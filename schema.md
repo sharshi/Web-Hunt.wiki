@@ -73,30 +73,29 @@
  - `upvotable_id` references `reviews, products`
  - index on `[:upvotable_id, :upvotable_type, :user_id], unique: true`
 
-# join-tables
 
 ## `topics`
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | not null, primary key |
 | `name` | string | not null, indexed |
-| `product_id` | integer | not null, indexed, foreign key |  
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
  - `product_id` references `products`
- - index on `[:name, :product_id], unique: true`
 
-## `makers` 
+# join-tables
 
+## `products_topics`
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | not null, primary key |
-| `user_id` | integer | not null, indexed, foreign key |
 | `product_id` | integer | not null, indexed, foreign key |  
+| `topic_id` | integer | not null, indexed, foreign key |  
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
- - `user_id` references `users`  
  - `product_id` references `products`
- - index on `[:product_id, :user_id], unique: true`
+ - `topic_id` references `topic`
+ - index on `[:topic_id, :product_id], unique: true`
+
