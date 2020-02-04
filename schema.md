@@ -54,7 +54,8 @@
  - `reviewer_id` references `users`  
  - `product_id` references `products`
  - `parent_review` references `reviews`
- - index on `[:product_id, :user_id], unique: true`
+ - index on `reviewer_id`
+ - index on `product_id`
 
 ## `upvotes`
 
