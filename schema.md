@@ -96,6 +96,6 @@
 | `updated_at` | datetime | not null |
 
  - `product_id` references `products`
- - `topic_id` references `topic`
+ - `topic_id` references `topics`
  - index on `[:topic_id, :product_id], unique: true`
 
