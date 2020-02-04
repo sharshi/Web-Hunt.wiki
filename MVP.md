@@ -4,7 +4,7 @@ Web Hunt, allows creators to share their products and receive feedback from tech
 
  - [ ] Hosting on Heroku
  - [ ] New account creation, login, and guest/demo login
- - [ ] Add create production README (final step
+ - [ ] Add create production README (final step)
 
     1. **new account creation, login, guest/demo login** 
        - [ ] Adequate styling
