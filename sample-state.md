@@ -13,7 +13,9 @@
         "status": true,
         "youtube": "/OfficialSnaptalk",
         "twitter": "@Snaptalk",
-        "authorId": 11
+        "authorId": 11,
+        "reviewIds": [35,77],
+        "upVoteUserIds" [45,46,47]
       },
       "6": {
         "id": 6,
@@ -24,7 +26,8 @@
         "website": "http://www.friendster.com",
         "thumbnail": "https://upload.wikimedia.org/wikipedia/en/e/e3/Friendster_screenshot.jpg",
         "status": false,
-        "authorId": 4
+        "authorId": 4,
+        "upVoteUserIds" [48,49,50]
       }
     },
     "users": {
@@ -32,13 +35,17 @@
         "id": 13,
         "username": "sam_i_am",
         "email": "hello@gmailmail.com",
-        "profilePicture": "https://cdn.imagetimelandtogo.com/photo/samiam-967334_960_720.jpg"
+        "profilePicture": "https://cdn.imagetimelandtogo.com/photo/samiam-967334_960_720.jpg",
+        "huntedProductIds": [4,5,6],
+        "reviewIds": [1]
       },
       "14": {
         "id": 14,
         "username": "red_buffalo",
         "email": "red_buffalo@gmailmail.com",
-        "profilePicture": "https://cdn.imagetimelandtogo.com/photo/red_buffalo-967334_960_720.jpg"
+        "profilePicture": "https://cdn.imagetimelandtogo.com/photo/red_buffalo-967334_960_720.jpg",
+        "huntedProductIds": [3],
+        "reviewIds": [35,77]
       }
     },
     "reviews": {
@@ -47,14 +54,16 @@
         "reviewerId": 13,
         "productId": 1,
         "title": "Amazing product!",
-        "text": "I'm looking forward to using this on a daily basis."
+        "text": "I'm looking forward to using this on a daily basis.",
+        "upVoteUserIds" [51,52,53]
       },
       "11": {
         "id": 11,
         "reviewerId": 13,
         "productId": 37,
         "title": "Total timesaver",
-        "text": "This app helps me sreamline my daily schedule."
+        "text": "This app helps me sreamline my daily schedule.",
+        "upVoteUserIds" [54,55,56]
       },
       "12": {
         "id": 12,
@@ -62,7 +71,8 @@
         "productId": 248,
         "title": "Thanks!",
         "text": "It's always a pleasure hearing positive feedback from users.",
-        "parentReview": 11
+        "parentReview": 11,
+        "upVoteUserIds" [57]
       }
     },
     "topics": {
