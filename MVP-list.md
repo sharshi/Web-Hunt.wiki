@@ -40,7 +40,7 @@ Web Hunt, allows creators to share their products and receive feedback from tech
  - [ ] Adequate and appropriate seeds to demonstrate the feature
 ### 7. **Bonus: Upvotes and Tags** **2 days**
  - logged in users can upvote comments or products
- - posts can be orderes by vote count
+ - posts can be orders by vote count
  - users can filter view by tag
  - [ ] Adequate styling
  - [ ] Smooth, bug-free navigation
