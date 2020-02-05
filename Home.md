@@ -1,5 +1,5 @@
 Welcome to the Web-Hunt wiki!
 
- - [schema](https://github.com/sharshi/Web-Hunt/wiki/schema)
+ - [Schema](https://github.com/sharshi/Web-Hunt/wiki/schema)
  - [MVP](https://github.com/sharshi/Web-Hunt/wiki/MVP)
- - [state shape](https://github.com/sharshi/Web-Hunt/wiki/state-shape)
+ - [Sample State](https://github.com/sharshi/Web-Hunt/wiki/sample-state)
