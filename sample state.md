@@ -115,7 +115,9 @@
     ]
   },
   "session": {
-    "currentUserId": 25
+    "currentUser": {
+      "id": 25,
+      "name": "heyo cool"
   }
 }
 ```
