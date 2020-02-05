@@ -1,5 +1,5 @@
-# front-end routes
-# component tree 
+front-end routes /
+component tree 
 
 # root
 

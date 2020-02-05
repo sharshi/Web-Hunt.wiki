@@ -4,5 +4,5 @@ Welcome to the Web-Hunt wiki!
  - [MVP](https://github.com/sharshi/Web-Hunt/wiki/MVP)
  - [Sample State](https://github.com/sharshi/Web-Hunt/wiki/sample-state)
  - [Backend Routes](https://github.com/sharshi/Web-Hunt/wiki/backend-routes)
- - [Frontend Routes](https://github.com/sharshi/Web-Hunt/wiki/component-tree)
+ - [Frontend Routes](https://github.com/sharshi/Web-Hunt/wiki/frontend-routes)
  
