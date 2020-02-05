@@ -2,8 +2,8 @@
 
 Web Hunt, allows creators to share their products and receive feedback from tech enthusiasts.
 
- - [ ] Hosting on Heroku **(02/10/2020) .5 days**
-
+ - [x] Hosting on Heroku **(02/10/2020) .5 days**
+   [web-hunt.herokuapp.com](https://web-hunt.herokuapp.com/)
 ### 1. **new account creation, login, guest/demo login** **(02/11/2020) 1.5 days** 
  - [ ] Adequate styling
  - [ ] Smooth, bug-free navigation
