@@ -7,22 +7,22 @@
 ### list
 #### list item
 
-# profile
-## header
-## main section
-### goals
-### upvotes
-## sidebar
-### aggregated data
+## profile
+### header
+### main section
+#### goals
+#### upvotes
+### sidebar
+#### aggregated data
 
-# product modal
-## header
-## main section
-### carousel
-### description
-### discussion
-#### form
-#### review list
-## sidebar
-### links
-### realted products list
+## product modal
+### header
+### main section
+#### carousel
+#### description
+#### discussion
+##### form
+##### review list
+### sidebar
+#### links
+#### realted products #list
