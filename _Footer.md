@@ -1,1 +1,1 @@
-[sharshi/Web-Hunt](github.com/sharshi/Web-Hunt)
+[sharshi/Web-Hunt](http://github.com/sharshi/Web-Hunt)
