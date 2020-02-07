@@ -6,6 +6,5 @@
  - [Frontend Routes](https://github.com/sharshi/Web-Hunt/wiki/frontend-routes)
 
 
-***
 **More**
  - [Collections](https://github.com/sharshi/Web-Hunt/wiki/collections)
