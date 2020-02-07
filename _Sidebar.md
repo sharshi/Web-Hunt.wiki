@@ -1,7 +1,4 @@
-[Wiki](https://github.com/sharshi/Web-Hunt/wiki)
-
-***
-
+**[Wiki](https://github.com/sharshi/Web-Hunt/wiki)**
  - [Schema](https://github.com/sharshi/Web-Hunt/wiki/schema)
  - [MVP](https://github.com/sharshi/Web-Hunt/wiki/MVP-list)
  - [Sample State](https://github.com/sharshi/Web-Hunt/wiki/sample-state)
@@ -10,5 +7,5 @@
 
 
 ***
- - **More**
-     - [Collections](https://github.com/sharshi/Web-Hunt/wiki/collections)
+**More**
+ - [Collections](https://github.com/sharshi/Web-Hunt/wiki/collections)
