@@ -4,16 +4,16 @@ Structure:
 + `Root`
   + `App`
     + `NavBar`
-      + Logo, Search, NavLinks, SessionLinks
+      + Logo, Search, NavLinks, SessionLinks (Session links changes depending if logged in or not)
     + main component*
     + `Sidebar` <- extensible by Profile and Products
     + `Footer`
 
 The following routes, will render as the main component*.
 
- 🚪- Logged in users redirected
+ 🚪- `Auth Route`
 
- 🔒- Must be logged in to access
+ 🔒- `Protected Route`
 + `/`
   + `Splash`
 + `/login` 🚪
@@ -24,7 +24,8 @@ The following routes, will render as the main component*.
   + `ProductIndex`
     + `ProductIndexItem`
 + `/profile` 🔒
-  + similar to users below, but behind auth
+  + similar to `/users/:userId` below, but behind auth and with editing capabilities
++ `/profile/edit` 🔒
 + `/users/:userId`
   + `ProfileComponent`
   + `ProductIndex`
