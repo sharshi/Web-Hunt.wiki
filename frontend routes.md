@@ -24,7 +24,7 @@ The following routes, will render as the main component*.
   + `ProductIndex`
     + `ProductIndexItem`
 + `/profile` 🔒
-  similar to users below, but behind auth
+  + similar to users below, but behind auth
 + `/users/:userId`
   + `ProfileComponent`
   + `ProductIndex`
