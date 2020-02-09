@@ -1,46 +1,40 @@
-front-end routes /
-component tree 
+## Frontend Routes
 
-# root
+Structure:
++ `Root`
+  + `App`
+    + `NavBar`
+      + Logo, Search, NavLinks, SessionLinks
+    + main component*
+    + `Sidebar` <- extensible by Profile and Products
+    + `Footer`
 
-## header 
-### logo
-### search
-### links
-### left links
+The following routes, will render as the main component*.
 
-## feed
-### title
-### sort 
-#### popular
-#### newest
-### list
-#### list item
-
-react route: /profile or /profile/:id
-## profile 
-### header
-### main section
-#### goals
-#### upvotes
-### sidebar
-#### aggregated data
-
-react route: /product/:id
-## product modal 
-### header
-### main section
-#### carousel
-#### description
-#### discussion
-##### form
-##### review list
-### sidebar
-#### links
-#### realted products list
-
-## sidebar
-### lists, top discussion etc.
-
-
-## search results or tags ?query=hello or ?tag=hi
++ `/`
+  + `Splash`
++ `/login`
+  + `SessionForm`
++ `/signup`
+  + `SessionForm`
++ `/feed`
+  + `ProductIndex`
+    + `ProductIndexItem`
++ `/users/:userId`
+  + `ProfileComponent`
+  + `ProductIndex`
+    + `ProductIndexItem`
+  + `ProfileSidebar` 
+    + goals, upvotes, aggregated data
++ `/products/new`
+  + `ProductForm`
++ `/products/:productId`
+  + `ProductComponent`
+    + carousel, description, discussion, newCommentForm, review list, 
+  + `ProductSidabar`
+    + related products list
++ `/products/:productId/edit`
+  + `ProductForm`
++ `/search`
+  + similar to feed, but can also have users displayed
+  + search results or tags ?query=hello or ?tag=hi
