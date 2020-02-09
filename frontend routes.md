@@ -10,30 +10,33 @@ Structure:
     + `Footer`
 
 The following routes, will render as the main component*.
-
+ 🚪- Logged in users redirected
+ 🔒- Must be logged in to access
 + `/`
   + `Splash`
-+ `/login`
++ `/login` 🚪
   + `SessionForm`
-+ `/signup`
++ `/signup` 🚪
   + `SessionForm`
-+ `/feed`
++ `/feed` 
   + `ProductIndex`
     + `ProductIndexItem`
++ `/profile` 🔒
+  similar to users below, but behind auth
 + `/users/:userId`
   + `ProfileComponent`
   + `ProductIndex`
     + `ProductIndexItem`
   + `ProfileSidebar` 
     + goals, upvotes, aggregated data
-+ `/products/new`
++ `/products/new` 🔒
   + `ProductForm`
 + `/products/:productId`
   + `ProductComponent`
     + carousel, description, discussion, newCommentForm, review list, 
   + `ProductSidabar`
     + related products list
-+ `/products/:productId/edit`
++ `/products/:productId/edit` 🔒
   + `ProductForm`
 + `/search`
   + similar to feed, but can also have users displayed
