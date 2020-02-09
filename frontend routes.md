@@ -10,7 +10,9 @@ Structure:
     + `Footer`
 
 The following routes, will render as the main component*.
+
  🚪- Logged in users redirected
+
  🔒- Must be logged in to access
 + `/`
   + `Splash`
