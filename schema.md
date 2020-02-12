@@ -17,6 +17,7 @@
  - index on `username, unique: true`
  - index on `email, unique: true`
  - index on `session_token, unique: true`
+ + `has_one_attached :profile_picture`
 
 ## `products`
 
@@ -36,8 +37,9 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-+ `hunter_id` references `users`
-+ index on `hunter_id`
+ + `hunter_id` references `users`
+ + index on `hunter_id`
+ + `has_one_attached :logo`
 
 ## `reviews`
 
