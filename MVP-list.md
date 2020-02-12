@@ -5,9 +5,9 @@ Web Hunt, allows creators to share their products and receive feedback from tech
  - [x] Hosting on Heroku **(02/10/2020) .5 days**
    [web-hunt.herokuapp.com](https://web-hunt.herokuapp.com/)
 ### 1. **new account creation, login, guest/demo login** **(02/11/2020) 1.5 days** 
- - [ ] Adequate styling
- - [ ] Smooth, bug-free navigation
- - [ ] Adequate and appropriate seeds to demonstrate the feature 
+ - [x] Adequate styling
+ - [x] Smooth, bug-free navigation
+ - [x] Adequate and appropriate seeds to demonstrate the feature 
 ### 2. **Products** **(02/12/2020) 2 days** 
  - display index of product items when clicked shows product detail modal
  - set up hosting ([AWS](https://aws.amazon.com/media-sharing/) / [Cloudinary](https://cloudinary.com/)) for images
