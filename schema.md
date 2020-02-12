@@ -26,7 +26,7 @@
 | `launch_date` | datetime | not null |
 | `title` | string | not null |
 | `tagline` | string | not null |
-| `desctription` | string | not null |
+| `description` | string | not null |
 | `website` | string | not null |
 | `thumbnail` | string | not null |
 | `status` | string | not null |
