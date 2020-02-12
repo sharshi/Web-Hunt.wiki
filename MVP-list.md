@@ -10,7 +10,7 @@ Web Hunt, allows creators to share their products and receive feedback from tech
  - [x] Adequate and appropriate seeds to demonstrate the feature 
 ### 2. **Products** **(02/12/2020) 2 days** 
  - display index of product items when clicked shows product detail modal
- - set up hosting ([AWS](https://aws.amazon.com/media-sharing/) / [Cloudinary](https://cloudinary.com/)) for images
+ - [x] set up hosting [AWS](https://aws.amazon.com/media-sharing/) for images
  - [ ] Adequate styling
  - [ ] Smooth, bug-free navigation
  - [ ] Adequate and appropriate seeds to demonstrate the feature
