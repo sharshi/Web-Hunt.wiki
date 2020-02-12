@@ -15,8 +15,10 @@ Web Hunt, allows creators to share their products and receive feedback from tech
  - [ ] Smooth, bug-free navigation
  - [ ] Adequate and appropriate seeds to demonstrate the feature
 ### 3. **Profile Page** **(02/16/2020) 1 day**
- - users can edit their profile and upload a profile picture
+ - users can edit their profile and upload a profile picture `#/@:userName/edit`
  - logged in users can view the profile of other users
+ - on signup users can set / update their profile with personal info
+ - navbar shows right drop-down menu ['my profile', 'logout']
  - [ ] Adequate styling
  - [ ] Smooth, bug-free navigation
  - [ ] Adequate and appropriate seeds to demonstrate the feature
