@@ -49,7 +49,7 @@
 | `reviewer_id` | integer | not null, indexed, foreign key |
 | `product_id` | integer | not null, indexed, foreign key |
 | `title` | string | not null |
-| `text` | string | not null |
+| `body` | string | not null |
 | `parent_review` | integer | optional, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
@@ -83,8 +83,6 @@
 | `name` | string | not null, indexed |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-
- - `product_id` references `products`
 
 # join-tables
 
