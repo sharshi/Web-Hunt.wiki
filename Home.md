@@ -1,4 +1,4 @@
-[Web-Hunt Live](https://web-hunt.herokuapp.com/)
+[Web-Hunt Live](https://webhunt.dev)
 
  - [Schema](https://github.com/sharshi/Web-Hunt/wiki/schema)
  - [MVP list](https://github.com/sharshi/Web-Hunt/wiki/MVP-list)
